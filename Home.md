@@ -1,3 +1,4 @@
+### How to make an ImageView with rounded corners?
 In folder `res/drawable` add resource `frame.xml`
 ```xml
 <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
